@@ -456,6 +456,16 @@ Every Short that has gone out or is queued on @GusGamesNor (`UCbeSe83K2QOwYBHZ0C
 | `anomaly-observatory/marketing/pairs/static_screen/spot.mp4` | A tiny detail changed. Did you see it? | 2026-11-29 06:00 | https://youtube.com/shorts/MCuxKWxm4uk | Planlagt (verified in Studio 2026-11-28) |
 | `plus1-jump/marketing/clips/climb_tier3.mp4` | When the steps get taller, so does your jump | 2026-11-29 08:00 | https://youtube.com/shorts/TIpnc_lQRx4 | Planlagt (verified in Studio 2026-11-28) |
 | `grow-a-crystal/marketing/clips/plant_seed.mp4` | Planting the first seed | 2026-11-29 10:00 | https://youtube.com/shorts/nmRI5NduYhU | Planlagt (verified in Studio 2026-11-28) |
+| `plus1-jump/marketing/clips/saw_tier5.mp4` | Climbing past the first obstacle | 2026-11-29 16:00 | https://youtube.com/shorts/HQrf78OLFh8 | Planlagt (verified in Studio 2026-11-29) |
+| `grow-a-crystal/marketing/clips/cavern_descend.mp4` | From the basin to the first socket | 2026-11-29 18:00 | https://youtube.com/shorts/sXXChisZC6U | Planlagt (verified in Studio 2026-11-29) |
+| `labyrint-spill/marketing/clips/lobby_enter.mp4` | Three doors into the maze | 2026-11-29 20:00 | https://youtube.com/shorts/coMXdgLYn54 | Planlagt (verified in Studio 2026-11-29) |
+| `anomaly-observatory/marketing/pairs/door_extra/spot.mp4` | Count the doors | 2026-11-29 22:00 | https://youtube.com/shorts/xKdtWgOC2H8 | Planlagt (verified in Studio 2026-11-29) |
+| `grow-a-crystal/marketing/clips/grow_timelapse.mp4` | A crystal growing in 60 seconds, sped up | 2026-11-30 00:00 | https://youtube.com/shorts/YhU2EVcgYfw | Planlagt (verified in Studio 2026-11-29) |
+| `labyrint-spill/marketing/clips/coins_and_exit.mp4` | Clearing level 1 of the maze | 2026-11-30 02:00 | https://youtube.com/shorts/hINRqVsECO0 | Planlagt (verified in Studio 2026-11-29) |
+| `anomaly-observatory/marketing/pairs/scope_gone/spot.mp4` | 4 seconds. One thing is gone. Find it | 2026-11-30 04:00 | https://youtube.com/shorts/wVBc5HHRFjg | Planlagt (verified in Studio 2026-11-29) |
+| `plus1-jump/marketing/clips/pendulum_tier6.mp4` | Six more platforms, six more jump power | 2026-11-30 06:00 | https://youtube.com/shorts/DmUeOpXO-v4 | Planlagt (verified in Studio 2026-11-29) |
+| `grow-a-crystal/marketing/clips/harvest.mp4` | Harvest day in the cavern | 2026-11-30 08:00 | https://youtube.com/shorts/iJV95vbsOGI | Planlagt (verified in Studio 2026-11-29) |
+| `labyrint-spill/marketing/clips/level2_run.mp4` | Level 2, start to exit | 2026-11-30 10:00 | https://youtube.com/shorts/88MOUoF2FbU | Planlagt (verified in Studio 2026-11-29) |
 
 All uploads: audience "Nei, den er ikke laget for barn", description ends with the AI-assistant line and the game link, `#shorts #roblox` in the title.
 
