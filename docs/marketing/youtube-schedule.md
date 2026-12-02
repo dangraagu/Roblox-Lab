@@ -476,6 +476,16 @@ Every Short that has gone out or is queued on @GusGamesNor (`UCbeSe83K2QOwYBHZ0C
 | `anomaly-observatory/marketing/pairs/chair_moved/spot.mp4` | Nothing is missing. Something moved | 2026-12-02 06:00 | https://youtube.com/shorts/AcxgUAayQO4 | Planlagt (verified in Studio 2026-12-01) |
 | `plus1-jump/marketing/clips/saw_tier5.mp4` | Climbing past the first obstacle | 2026-12-02 08:00 | https://youtube.com/shorts/awq51-3mEZo | Planlagt (verified in Studio 2026-12-01) |
 | `grow-a-crystal/marketing/clips/cavern_climb.mp4` | Eight terraces of crystal sockets | 2026-12-02 10:00 | https://youtube.com/shorts/eLX2EGTGr4I | Planlagt (verified in Studio 2026-12-01) |
+| `labyrint-spill/marketing/clips/lobby_enter.mp4` | Three doors into the maze | 2026-12-02 20:00 | https://youtube.com/shorts/lzvJ2wS7AQE | Planlagt (verified in Studio 2026-12-02) |
+| `anomaly-observatory/marketing/pairs/scope_gone/spot.mp4` | 4 seconds. One thing is gone. Find it | 2026-12-02 22:00 | https://youtube.com/shorts/-ddW376aOPk | Planlagt (verified in Studio 2026-12-02) |
+| `grow-a-crystal/marketing/clips/grow_timelapse.mp4` | A crystal growing in 60 seconds, sped up | 2026-12-03 00:00 | https://youtube.com/shorts/89VkSOjJD14 | Planlagt (verified in Studio 2026-12-02) |
+| `labyrint-spill/marketing/clips/coins_and_exit.mp4` | Clearing level 1 of the maze | 2026-12-03 02:00 | https://youtube.com/shorts/P6fKI70QFfQ | Planlagt (verified in Studio 2026-12-02) |
+| `anomaly-observatory/marketing/pairs/twin_scope/spot.mp4` | Something in this hall is doubled | 2026-12-03 04:00 | https://youtube.com/shorts/vY_-lQvZLdM | Planlagt (verified in Studio 2026-12-02) |
+| `plus1-jump/marketing/clips/climb_tier1.mp4` | Every step you take gives +1 jump | 2026-12-03 06:00 | https://youtube.com/shorts/6I_0KuIx8QI | Planlagt (verified in Studio 2026-12-02) |
+| `grow-a-crystal/marketing/clips/harvest.mp4` | Harvest day in the cavern | 2026-12-03 08:00 | https://youtube.com/shorts/UBC_W7dsgL4 | Planlagt (verified in Studio 2026-12-02) |
+| `labyrint-spill/marketing/clips/level2_run.mp4` | Level 2, start to exit | 2026-12-03 10:00 | https://youtube.com/shorts/n-6vS0s3peg | Planlagt (verified in Studio 2026-12-02) |
+| `anomaly-observatory/marketing/pairs/lights_out/spot.mp4` | Easy one. Did you get it? | 2026-12-03 12:00 | https://youtube.com/shorts/3ULg7mTUleE | Planlagt (verified in Studio 2026-12-02) |
+| `plus1-jump/marketing/clips/code_launch.mp4` | What +100 jump power does to one jump | 2026-12-03 14:00 | https://youtube.com/shorts/dbxBVlYmwqs | Planlagt (verified in Studio 2026-12-02) |
 
 All uploads: audience "Nei, den er ikke laget for barn", description ends with the AI-assistant line and the game link, `#shorts #roblox` in the title.
 
