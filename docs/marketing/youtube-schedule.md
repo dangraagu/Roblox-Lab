@@ -496,6 +496,16 @@ Every Short that has gone out or is queued on @GusGamesNor (`UCbeSe83K2QOwYBHZ0C
 | `labyrint-spill/marketing/clips/coins_and_exit.mp4` | Clearing level 1 of the maze | 2026-12-05 06:00 | https://youtube.com/shorts/jS04xV4UDak | Planlagt (verified in Studio 2026-12-04) |
 | `anomaly-observatory/marketing/pairs/static_screen/spot.mp4` | Only the sharp-eyed get this one | 2026-12-05 08:00 | https://youtube.com/shorts/5rwzv1kmnAQ | Planlagt (verified in Studio 2026-12-04) |
 | `plus1-jump/marketing/clips/code_launch.mp4` | Same jump. Before and after one code | 2026-12-05 10:00 | https://youtube.com/shorts/QpLVitH3uNU | Planlagt (verified in Studio 2026-12-04) |
+| `anomaly-observatory/marketing/pairs/chair_moved/spot.mp4` | Advance or turn back? You have 4 seconds | 2026-12-05 16:00 | https://youtube.com/shorts/LytEAkyz8UU | Planlagt (verified in Studio 2026-12-05) |
+| `plus1-jump/marketing/clips/tower_path.mp4` | Every platform up to tier 6 | 2026-12-05 18:00 | https://youtube.com/shorts/TOXnFsGlx1o | Planlagt (verified in Studio 2026-12-05) |
+| `grow-a-crystal/marketing/clips/plant_seed.mp4` | Planting the first seed | 2026-12-05 20:00 | https://youtube.com/shorts/k6pgBEYVvKs | Planlagt (verified in Studio 2026-12-05) |
+| `labyrint-spill/marketing/clips/lobby_enter.mp4` | Pick a door: solo, group or friends | 2026-12-05 22:00 | https://youtube.com/shorts/TLvdwObMXLg | Planlagt (verified in Studio 2026-12-05) |
+| `plus1-jump/marketing/clips/climb_tier3.mp4` | When the steps get taller, so does your jump | 2026-12-06 00:00 | https://youtube.com/shorts/TFz2ttP0fkk | Planlagt (verified in Studio 2026-12-05) |
+| `grow-a-crystal/marketing/clips/cavern_descend.mp4` | From the basin to the first socket | 2026-12-06 02:00 | https://youtube.com/shorts/iviApZjXMcw | Planlagt (verified in Studio 2026-12-05) |
+| `labyrint-spill/marketing/clips/coins_and_exit.mp4` | Coins, gems, exit. Level 1 done | 2026-12-06 04:00 | https://youtube.com/shorts/IeN1xGoNzjg | Planlagt (verified in Studio 2026-12-05) |
+| `anomaly-observatory/marketing/pairs/door_extra/spot.mp4` | The far end of this hall is wrong | 2026-12-06 06:00 | https://youtube.com/shorts/9En26oD5r0U | Planlagt (verified in Studio 2026-12-05) |
+| `plus1-jump/marketing/clips/saw_tier5.mp4` | Climbing past the first obstacle | 2026-12-06 08:00 | https://youtube.com/shorts/bPzSsnKy1LE | Planlagt (verified in Studio 2026-12-05) |
+| `grow-a-crystal/marketing/clips/grow_timelapse.mp4` | A crystal growing in 60 seconds, sped up | 2026-12-06 10:00 | https://youtube.com/shorts/soU3CN_eo64 | Planlagt (verified in Studio 2026-12-05) |
 
 All uploads: audience "Nei, den er ikke laget for barn", description ends with the AI-assistant line and the game link, `#shorts #roblox` in the title.
 
